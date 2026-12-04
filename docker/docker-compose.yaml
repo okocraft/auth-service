@@ -19,7 +19,7 @@ services:
       timeout: 5s
       retries: 3
   auth_service_db_migration:
-    image: arigaio/atlas:1.4.2-community-alpine@sha256:73d0067b3200d674b17ce98832130d2abfac03922aabc087abb7c265ba6cdd3e
+    image: arigaio/atlas:1.4.3-community-alpine@sha256:b61c4964610386635f4b4367d6c80dc43759550389aae3e6adc77e2096c61d9b
     command: >
       schema apply
       --auto-approve
